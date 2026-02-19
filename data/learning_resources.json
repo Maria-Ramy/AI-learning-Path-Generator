@@ -1,0 +1,134 @@
+{
+  "ai_fundamentals": {
+    "beginner": [
+      {
+        "step": "Introduction to AI and Machine Learning",
+        "resource": "Andrew Ng's Machine Learning Course (Coursera)",
+        "duration": "4 weeks",
+        "url": "https://www.coursera.org/learn/machine-learning"
+      },
+      {
+        "step": "Python for Data Science",
+        "resource": "Python Data Science Handbook (Free Online)",
+        "duration": "2 weeks",
+        "url": "https://jakevdp.github.io/PythonDataScienceHandbook/"
+      },
+      {
+        "step": "Math for Machine Learning",
+        "resource": "Khan Academy - Linear Algebra & Statistics",
+        "duration": "3 weeks",
+        "url": "https://www.khanacademy.org/"
+      }
+    ],
+    "intermediate": [
+      {
+        "step": "Deep Learning Specialization",
+        "resource": "Deep Learning by Andrew Ng (Coursera)",
+        "duration": "12 weeks",
+        "url": "https://www.coursera.org/specializations/deep-learning"
+      },
+      {
+        "step": "Natural Language Processing",
+        "resource": "Hugging Face NLP Course",
+        "duration": "6 weeks",
+        "url": "https://huggingface.co/learn/nlp-course"
+      },
+      {
+        "step": "Computer Vision Basics",
+        "resource": "Stanford CS231n (YouTube)",
+        "duration": "8 weeks",
+        "url": "https://www.youtube.com/playlist?list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv"
+      }
+    ],
+    "advanced": [
+      {
+        "step": "Advanced Deep Learning",
+        "resource": "Fast.ai Deep Learning for Coders",
+        "duration": "10 weeks",
+        "url": "https://course.fast.ai/"
+      },
+      {
+        "step": "Transformers and LLMs",
+        "resource": "Hugging Face Transformers Documentation",
+        "duration": "6 weeks",
+        "url": "https://huggingface.co/docs/transformers"
+      },
+      {
+        "step": "Research Papers Implementation",
+        "resource": "Papers with Code",
+        "duration": "Ongoing",
+        "url": "https://paperswithcode.com/"
+      }
+    ]
+  },
+  "web_development": {
+    "beginner": [
+      {
+        "step": "HTML & CSS Basics",
+        "resource": "FreeCodeCamp HTML/CSS",
+        "duration": "2 weeks",
+        "url": "https://www.freecodecamp.org/"
+      },
+      {
+        "step": "JavaScript Fundamentals",
+        "resource": "JavaScript.info",
+        "duration": "4 weeks",
+        "url": "https://javascript.info/"
+      }
+    ],
+    "intermediate": [
+      {
+        "step": "React.js",
+        "resource": "React Official Tutorial",
+        "duration": "6 weeks",
+        "url": "https://react.dev/learn"
+      }
+    ],
+    "advanced": [
+      {
+        "step": "Full Stack Development",
+        "resource": "The Odin Project",
+        "duration": "12 weeks",
+        "url": "https://www.theodinproject.com/"
+      }
+    ]
+  },
+  "data_science": {
+    "beginner": [
+      {
+        "step": "Statistics Fundamentals",
+        "resource": "Khan Academy Statistics",
+        "duration": "3 weeks",
+        "url": "https://www.khanacademy.org/math/statistics-probability"
+      },
+      {
+        "step": "Pandas and NumPy",
+        "resource": "Kaggle Learn",
+        "duration": "2 weeks",
+        "url": "https://www.kaggle.com/learn"
+      }
+    ],
+    "intermediate": [
+      {
+        "step": "Data Visualization",
+        "resource": "Matplotlib & Seaborn Tutorials",
+        "duration": "3 weeks",
+        "url": "https://seaborn.pydata.org/tutorial.html"
+      },
+      {
+        "step": "SQL for Data Analysis",
+        "resource": "Mode SQL Tutorial",
+        "duration": "4 weeks",
+        "url": "https://mode.com/sql-tutorial/"
+      }
+    ],
+    "advanced": [
+      {
+        "step": "Big Data Processing",
+        "resource": "Apache Spark Documentation",
+        "duration": "8 weeks",
+        "url": "https://spark.apache.org/docs/latest/"
+      }
+    ]
+  }
+}
